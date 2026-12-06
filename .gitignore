@@ -5,3 +5,5 @@ __pycache__/
 venv/
 .venv/
 .DS_Store
+lab06/datasets/csv/
+lab06/java/out/

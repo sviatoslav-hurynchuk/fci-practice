@@ -1,0 +1,7 @@
+java_version=17.0.19
+iters=2000
+lr=0.005
+train_accuracy=99.04306220095694
+test_accuracy=70.0
+load_seconds=0.309
+train_seconds=22.911

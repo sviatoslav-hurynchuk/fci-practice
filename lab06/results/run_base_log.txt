@@ -1,0 +1,73 @@
+
+======================================================================
+0. Самоперевірка функцій
+======================================================================
+All tests passed!
+
+======================================================================
+1. Завантаження та огляд даних
+======================================================================
+Number of training examples: m_train = 209
+Number of testing examples: m_test = 50
+Height/Width of each image: num_px = 64
+Each image is of size: (64, 64, 3)
+train_set_x shape: (209, 64, 64, 3)
+train_set_y shape: (1, 209)
+test_set_x shape: (50, 64, 64, 3)
+test_set_y shape: (1, 50)
+y = [1], it's a 'cat' picture.
+
+======================================================================
+2. Попередня обробка
+======================================================================
+train_set_x_flatten shape: (12288, 209)
+test_set_x_flatten shape: (12288, 50)
+Датасет експортовано в: C:\Users\Админ\PycharmProjects\fci-demo\lab06\datasets\csv
+
+======================================================================
+3. Навчання моделі (iters=2000, lr=0.005)
+======================================================================
+Cost after iteration 0: 0.693147
+Cost after iteration 100: 0.584508
+Cost after iteration 200: 0.466949
+Cost after iteration 300: 0.376007
+Cost after iteration 400: 0.331463
+Cost after iteration 500: 0.303273
+Cost after iteration 600: 0.279880
+Cost after iteration 700: 0.260042
+Cost after iteration 800: 0.242941
+Cost after iteration 900: 0.228004
+Cost after iteration 1000: 0.214820
+Cost after iteration 1100: 0.203078
+Cost after iteration 1200: 0.192544
+Cost after iteration 1300: 0.183033
+Cost after iteration 1400: 0.174399
+Cost after iteration 1500: 0.166521
+Cost after iteration 1600: 0.159305
+Cost after iteration 1700: 0.152667
+Cost after iteration 1800: 0.146542
+Cost after iteration 1900: 0.140872
+train accuracy: 99.04306220095694 %
+test accuracy: 70.0 %
+Помилково класифіковано тестових зображень: 15 з 50: [5, 6, 10, 11, 13, 18, 19, 28, 29, 30, 33, 34, 41, 44, 46]
+
+======================================================================
+4. Дослідження вибору learning rate
+======================================================================
+Training a model with learning rate: 0.01
+train accuracy: 99.52 %, test accuracy: 68.00 %
+
+-------------------------------------------------------
+
+Training a model with learning rate: 0.001
+train accuracy: 89.00 %, test accuracy: 64.00 %
+
+-------------------------------------------------------
+
+Training a model with learning rate: 0.0001
+train accuracy: 68.42 %, test accuracy: 36.00 %
+
+-------------------------------------------------------
+
+
+Графіки збережено в: C:\Users\Админ\PycharmProjects\fci-demo\lab06\results
