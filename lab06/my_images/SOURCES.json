@@ -1,0 +1,72 @@
+[
+  {
+    "file": "cat/cat_tabby.jpg",
+    "query": "tabby cat portrait",
+    "title": "File:Tabby cat with blue eyes-3336579.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tabby_cat_with_blue_eyes-3336579.jpg",
+    "license": "CC0"
+  },
+  {
+    "file": "cat/cat_branch.jpg",
+    "query": "black cat",
+    "title": "File:Cat November 2010-1a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "file": "cat/cat_kitten.jpg",
+    "query": "kitten",
+    "title": "File:Six weeks old cat (aka).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Six_weeks_old_cat_(aka).jpg",
+    "license": "CC BY-SA 2.5"
+  },
+  {
+    "file": "cat/cat_snow.jpg",
+    "query": "cat in snow",
+    "title": "File:Felis catus-cat on snow.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "file": "cat/cat_sphynx.jpg",
+    "query": "sphynx cat",
+    "title": "File:Cat Sphynx. Kittens. img 11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cat_Sphynx._Kittens._img_11.jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "file": "non-cat/fox.jpg",
+    "query": "red fox vulpes vulpes portrait",
+    "title": "File:Alaska Red Fox (Vulpes vulpes).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg",
+    "license": "CC BY-SA 2.0"
+  },
+  {
+    "file": "non-cat/dog.jpg",
+    "query": "golden retriever puppy",
+    "title": "File:Callie the golden retriever puppy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Callie_the_golden_retriever_puppy.jpg",
+    "license": "CC BY 3.0"
+  },
+  {
+    "file": "non-cat/red_panda.jpg",
+    "query": "red panda ailurus",
+    "title": "File:Ailurus fulgens - Karlsruhe Zoo 01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_-_Karlsruhe_Zoo_01.jpg",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "file": "non-cat/car.jpg",
+    "query": "sports car",
+    "title": "File:Porsche 911, 70 Years Porsche Sports Car, Berlin (1X7A3904).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Porsche_911,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3904).jpg",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "file": "non-cat/mountains.jpg",
+    "query": "mountain landscape lake",
+    "title": "File:Mountains in snow, Mountain lake, Chola Valley, Nepal, Himalayas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mountains_in_snow,_Mountain_lake,_Chola_Valley,_Nepal,_Himalayas.jpg",
+    "license": "CC BY 4.0"
+  }
+]

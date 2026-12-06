@@ -1,0 +1,99 @@
+
+======================================================================
+0. Самоперевірка функцій
+======================================================================
+All tests passed!
+
+======================================================================
+1. Завантаження та огляд даних
+======================================================================
+Number of training examples: m_train = 209
+Number of testing examples: m_test = 50
+Height/Width of each image: num_px = 64
+Each image is of size: (64, 64, 3)
+train_set_x shape: (209, 64, 64, 3)
+train_set_y shape: (1, 209)
+test_set_x shape: (50, 64, 64, 3)
+test_set_y shape: (1, 50)
+y = [1], it's a 'cat' picture.
+
+======================================================================
+2. Попередня обробка
+======================================================================
+train_set_x_flatten shape: (12288, 209)
+test_set_x_flatten shape: (12288, 50)
+
+======================================================================
+3. Навчання моделі (iters=2000, lr=0.005)
+======================================================================
+Cost after iteration 0: 0.693147
+Cost after iteration 100: 0.584508
+Cost after iteration 200: 0.466949
+Cost after iteration 300: 0.376007
+Cost after iteration 400: 0.331463
+Cost after iteration 500: 0.303273
+Cost after iteration 600: 0.279880
+Cost after iteration 700: 0.260042
+Cost after iteration 800: 0.242941
+Cost after iteration 900: 0.228004
+Cost after iteration 1000: 0.214820
+Cost after iteration 1100: 0.203078
+Cost after iteration 1200: 0.192544
+Cost after iteration 1300: 0.183033
+Cost after iteration 1400: 0.174399
+Cost after iteration 1500: 0.166521
+Cost after iteration 1600: 0.159305
+Cost after iteration 1700: 0.152667
+Cost after iteration 1800: 0.146542
+Cost after iteration 1900: 0.140872
+train accuracy: 99.04306220095694 %
+test accuracy: 70.0 %
+Помилково класифіковано тестових зображень: 15 з 50: [5, 6, 10, 11, 13, 18, 19, 28, 29, 30, 33, 34, 41, 44, 46]
+
+======================================================================
+5. Власні зображення
+======================================================================
+Власних зображень: 10 (котів: 5)
+Точність базової моделі на власних зображеннях: 60.00 %
+Розширена навчальна вибірка: (12288, 219)
+Cost after iteration 0: 0.693147
+Cost after iteration 100: 0.620644
+Cost after iteration 200: 0.499965
+Cost after iteration 300: 0.401339
+Cost after iteration 400: 0.334298
+Cost after iteration 500: 0.305952
+Cost after iteration 600: 0.283132
+Cost after iteration 700: 0.263668
+Cost after iteration 800: 0.246805
+Cost after iteration 900: 0.232017
+Cost after iteration 1000: 0.218919
+Cost after iteration 1100: 0.207221
+Cost after iteration 1200: 0.196702
+Cost after iteration 1300: 0.187184
+Cost after iteration 1400: 0.178528
+Cost after iteration 1500: 0.170620
+Cost after iteration 1600: 0.163364
+Cost after iteration 1700: 0.156683
+Cost after iteration 1800: 0.150511
+Cost after iteration 1900: 0.144791
+train accuracy: 98.63013698630137 %
+test accuracy: 74.0 %
+Точність перенавченої моделі на власних зображеннях: 100.00 %
+
+image                                    y   before    after
+cat/cat_branch.jpg                       1        0        1
+cat/cat_kitten.jpg                       1        0        1
+cat/cat_snow.jpg                         1        1        1
+cat/cat_sphynx.jpg                       1        1        1
+cat/cat_tabby.jpg                        1        1        1
+non-cat/car.jpg                          0        1        0
+non-cat/dog.jpg                          0        0        0
+non-cat/fox.jpg                          0        1        0
+non-cat/mountains.jpg                    0        0        0
+non-cat/red_panda.jpg                    0        0        0
+
+                           базова  розширена
+train accuracy, %           99.04      98.63
+test accuracy, %            70.00      74.00
+
+Графіки збережено в: C:\Users\Админ\PycharmProjects\fci-demo\lab06\results

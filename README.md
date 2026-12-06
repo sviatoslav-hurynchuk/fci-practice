@@ -35,6 +35,13 @@
   * `ui.py` — віконний графічний додаток (Tkinter) у світлому стилі: візуалізація польоту корабля, станції та уламка, траєкторія руху, телеметрія стикування, живі графіки фітнесу та висоти.
   * `main.py` — точка входу запуску (підтримка GUI, ручного режиму, навчання ГА `--train` та офіційного заліку `--eval-auto`, `--eval-manual`).
 
+* **`lab06/`** — Лабораторна робота №6: «Логістична регресія з погляду нейронної мережі: розпізнавання котів на зображеннях».
+  * `logistic_regression.py` — програма з методичних вказівок: завантаження HDF5, розгортання та нормалізація, `sigmoid`, `propagate` (ф. 10–14), `optimize` (ф. 15), `predict`, `accuracy`, `model`, самоперевірка, власні зображення (`--my-images`), експорт у CSV (`--export`).
+  * `experiments.py` — завдання 3.2: вплив швидкості навчання $\alpha \in \{0.0001, 0.001, 0.005, 0.01, 0.05\}$ та кількості ітерацій $\{500, \dots, 5000\}$ (вартість на кожній ітерації, підрахунок зростань $J$), час навчання NumPy.
+  * `my_images/` — 10 власних зображень (5 котів, 5 не котів) з Wikimedia Commons, джерела та ліцензії — у `my_images/SOURCES.json`.
+  * `java/src/` — завдання 3.4: реалізація на Java 17 без ML-бібліотек (`Matrix.java` — власна лінійна алгебра, `LogisticRegression.java` — усі функції табл. 6.4 + самоперевірка, `CostPlot.java` — графік вартості через `java.awt`).
+  * `results/` — графіки та логи запусків.
+
 ## Запуск лабораторних робіт
 
 ### Лабораторна робота №1
@@ -70,4 +77,25 @@ python -m lab04.main --eval-auto
 
 # Офіційний залік ручного керування (Evaluate Manual)
 python -m lab04.main --eval-manual
+```
+
+### Лабораторна робота №6
+```bash
+cd lab06
+pip install -r requirements.txt
+
+# 3.1: повний цикл (самоперевірка, навчання, дослідження lr) + експорт CSV для Java
+python logistic_regression.py --export
+python logistic_regression.py --index 7 --no-study      # інше зображення датасету -> results/example.png
+
+# 3.2: дослідження гіперпараметрів
+python experiments.py
+
+# 3.3: власні зображення та перенавчання
+python logistic_regression.py --my-images my_images --no-study
+
+# 3.4: Java (потрібен JDK 17+; CSV має бути створений ключем --export)
+cd java
+javac -encoding UTF-8 -d out src/*.java
+java -cp out LogisticRegression --data ../datasets/csv --iters 2000 --lr 0.005
 ```
